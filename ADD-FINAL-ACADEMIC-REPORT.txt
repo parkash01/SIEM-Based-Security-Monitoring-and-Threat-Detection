@@ -1,0 +1,1 @@
+The earlier academic report found in the Library describes a proposed Windows endpoint and contains pending/illustrative evidence sections. Do not publish it as the final report without updating it to match the implemented Kali Linux + Wazuh lab, actual test evidence, and confirmed student details. Add the corrected final PDF in documentation/ after review.

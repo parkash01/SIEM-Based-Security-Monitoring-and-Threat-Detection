@@ -1,0 +1,12 @@
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+agent-authd.pass
+ossec-authd.pass
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

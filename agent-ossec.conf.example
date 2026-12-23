@@ -1,0 +1,17 @@
+<!-- Sanitised snippets only. Merge into the existing /var/ossec/etc/ossec.conf. -->
+
+<!-- Agent-to-manager connection: replace the address with your manager's lab IP. -->
+<client>
+  <server>
+    <address>WAZUH_MANAGER_IP</address>
+    <port>1514</port>
+    <protocol>tcp</protocol>
+  </server>
+</client>
+
+<!-- File Integrity Monitoring: add this directory entry inside the existing <syscheck> block. -->
+<syscheck>
+  <disabled>no</disabled>
+  <scan_on_start>yes</scan_on_start>
+  <directories check_all="yes" realtime="yes">/root/fim-test</directories>
+</syscheck>
